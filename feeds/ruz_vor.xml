@@ -5,7 +5,7 @@
 		<description>&lt;p&gt;Vítejte u našeho podcastu! Jeden z nás je businessman, druhý trader, a spolu se bavíme o ekonomii, financích, politice a mezinárodních vztazích. Děláme taky rozhovory s lidmi z celého světa: od Hongkongu po New York. Podcast je někdy česky, někdy anglicky. Btw, nemáme paywall ani se vám nesnažíme nic prodat. Na X (Twitter) nás najdete jako @janruzijan &amp;amp; @kweenolog.&lt;br /&gt;&lt;br /&gt;Welcome to our podcast! One of us is a businessman, the other is a trader, and we talk about macro, finance, politics, and international affairs. We also interview interesting people from all over the world, starting in Hong Kong and finishing in New York. Sometime podcast is in English, sometime in Czech. There's no paywall, and we don't sell anything. We simply provide data and facts. You can find us on X (Twitter): @janruzijan &amp;amp; @kweenolog.&lt;/p&gt;</description>
 		<link>https://novtom.github.io/rss/feeds/ruz_vor.xml</link>
 		<generator>Anchor Podcasts</generator>
-		<lastBuildDate>Wed, 25 Nov 2026 09:29:39 GMT</lastBuildDate>
+		<lastBuildDate>Wed, 02 Dec 2026 10:42:05 GMT</lastBuildDate>
 		<atom:link href="https://anchor.fm/s/f5e22098/podcast/rss" rel="self" type="application/rss+xml" />
 		<author>Jan Růžička</author>
 		<copyright>Jan Růžička</copyright>
@@ -23,6 +23,22 @@
 			<itunes:category text="Politics" />
 		</itunes:category>
 		<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" />
+		<item>
+			<title> Daně? Máme právo na ně! Díl 2: Evropa</title>
+			<description>&lt;p&gt;Druhé zasedání našeho daňového think tanku vyráží do Evropy. Co funguje a co ne? Estonsko má potřinácté za sebou nejlepší daňový systém v OECD a Švýcaři si dluhovou brzdu odhlasovali v referendu. Švédsko srazilo daně z poloviny HDP na 41 procent a nezchudlo. Francie vybírá nejvíc v Unii a v žebříčku konkurenceschopnosti je poslední. A Itálie zjistila, kolik stojí dárek za sto deset procent.&lt;/p&gt;
+</description>
+			<link>https://podcasters.spotify.com/pod/show/jan514/episodes/Dan--Mme-prvo-na-n--Dl-2-Evropa-e3td9l1</link>
+			<guid isPermaLink="false">3ca70c5f-577c-4cb3-9637-ce4cf407cfe0</guid>
+			<dc:creator>Jan Růžička</dc:creator>
+			<pubDate>Wed, 02 Dec 2026 10:40:05 GMT</pubDate>
+			<enclosure url="http://podcast-relay.novtom.workers.dev/?u=https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-2/438173988-44100-2-1f05372796a9f8.mp3" length="53345801" type="audio/mpeg" />
+			<itunes:summary>&lt;p&gt;Druhé zasedání našeho daňového think tanku vyráží do Evropy. Co funguje a co ne? Estonsko má potřinácté za sebou nejlepší daňový systém v OECD a Švýcaři si dluhovou brzdu odhlasovali v referendu. Švédsko srazilo daně z poloviny HDP na 41 procent a nezchudlo. Francie vybírá nejvíc v Unii a v žebříčku konkurenceschopnosti je poslední. A Itálie zjistila, kolik stojí dárek za sto deset procent.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:55:34</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" />
+			<itunes:episodeType>full</itunes:episodeType>
+		<itunes:title>Daně? Máme právo na ně! Díl 2: Evropa</itunes:title><media:thumbnail url="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" /></item>
 		<item>
 			<title>Daně? Máme právo na ně! Díl 1: teorie a Evropa</title>
 			<description>&lt;p&gt;Daně jsou díky PAQu zase sexy, jen nikdo nepočítá alternativy. Náš podcast proto na dva týdny zakládá daňový think tank. Milton Friedman, Rakouská škola, Keynes a Evropa: chválíme Estonsko a Švýcarsko, haníme Francii a Norsko. A kam patří Česko?&lt;/p&gt;
@@ -487,21 +503,5 @@
 			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" />
 			<itunes:episodeType>full</itunes:episodeType>
 		<itunes:title>A US Air Force General on Iran, Logistics, and the War That Comes from the Sky</itunes:title><media:thumbnail url="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" /></item>
-		<item>
-			<title>AI, čipy, roboti. Čínské inovace jedou</title>
-			<description>&lt;p&gt;Západní lídři jezdí do Pekingu s řečmi o „de-riskingu“. Umělá inteligence, polovodiče, baterie, robotika, elektromobilita, superaplikace i drony – to vše propojené vertikální integrací, agresivní průmyslovou politikou a kapitálem, který se nebojí riskovat.&lt;/p&gt;
-</description>
-			<link>https://podcasters.spotify.com/pod/show/jan514/episodes/AI--ipy--roboti--nsk-inovace-jedou-e3fsthj</link>
-			<guid isPermaLink="false">a22431e9-0e64-4589-8990-8fa5ef535b0a</guid>
-			<dc:creator>Jan Růžička</dc:creator>
-			<pubDate>Wed, 04 Mar 2026 05:30:00 GMT</pubDate>
-			<enclosure url="http://podcast-relay.novtom.workers.dev/?u=https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-2-3/419218996-44100-2-7cb5d3117ff63.mp3" length="45953357" type="audio/mpeg" />
-			<itunes:summary>&lt;p&gt;Západní lídři jezdí do Pekingu s řečmi o „de-riskingu“. Umělá inteligence, polovodiče, baterie, robotika, elektromobilita, superaplikace i drony – to vše propojené vertikální integrací, agresivní průmyslovou politikou a kapitálem, který se nebojí riskovat.&lt;/p&gt;
-</itunes:summary>
-			<itunes:explicit>false</itunes:explicit>
-			<itunes:duration>00:47:52</itunes:duration>
-			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" />
-			<itunes:episodeType>full</itunes:episodeType>
-		<itunes:title>AI, čipy, roboti. Čínské inovace jedou</itunes:title><media:thumbnail url="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" /></item>
 		</channel>
 </rss>
