@@ -5,7 +5,7 @@
 		<description>&lt;p&gt;Vítejte u našeho podcastu! Jeden z nás je businessman, druhý trader, a spolu se bavíme o ekonomii, financích, politice a mezinárodních vztazích. Děláme taky rozhovory s lidmi z celého světa: od Hongkongu po New York. Podcast je někdy česky, někdy anglicky. Btw, nemáme paywall ani se vám nesnažíme nic prodat. Na X (Twitter) nás najdete jako @janruzijan &amp;amp; @kweenolog.&lt;br /&gt;&lt;br /&gt;Welcome to our podcast! One of us is a businessman, the other is a trader, and we talk about macro, finance, politics, and international affairs. We also interview interesting people from all over the world, starting in Hong Kong and finishing in New York. Sometime podcast is in English, sometime in Czech. There's no paywall, and we don't sell anything. We simply provide data and facts. You can find us on X (Twitter): @janruzijan &amp;amp; @kweenolog.&lt;/p&gt;</description>
 		<link>https://novtom.github.io/rss/feeds/ruz_vor.xml</link>
 		<generator>Anchor Podcasts</generator>
-		<lastBuildDate>Tue, 08 Dec 2026 15:16:08 GMT</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 05:32:38 GMT</lastBuildDate>
 		<atom:link href="https://anchor.fm/s/f5e22098/podcast/rss" rel="self" type="application/rss+xml" />
 		<author>Jan Růžička</author>
 		<copyright>Jan Růžička</copyright>
@@ -23,6 +23,22 @@
 			<itunes:category text="Politics" />
 		</itunes:category>
 		<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" />
+		<item>
+			<title>Daně? Máme právo na ně! Díl 3: Česko</title>
+			<description>&lt;p&gt;Třetí zasedání našeho daňového think tanku, tentokrát s českými čísly. Česko nemá problém s příjmy, ale s výdaji. Práci trestáme odvody a stát utrácí rychleji, než vybírá. Hříchy vlád, kde škrtat a náš program: výdajová brzda, nižší odvody a estonský model. A zastáncům daně z kapitálu připomeneme, že kapitál musí nejdřív vzniknout.&lt;/p&gt;
+</description>
+			<link>https://podcasters.spotify.com/pod/show/jan514/episodes/Dan--Mme-prvo-na-n--Dl-3-esko-e3tqkku</link>
+			<guid isPermaLink="false">e12af53a-d036-4366-af2b-0b6d0fe9370f</guid>
+			<dc:creator>Jan Růžička</dc:creator>
+			<pubDate>Wed, 09 Dec 2026 05:30:00 GMT</pubDate>
+			<enclosure url="http://podcast-relay.novtom.workers.dev/?u=https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-8/438776501-44100-2-5ebf8d731d311.mp3" length="47470549" type="audio/mpeg" />
+			<itunes:summary>&lt;p&gt;Třetí zasedání našeho daňového think tanku, tentokrát s českými čísly. Česko nemá problém s příjmy, ale s výdaji. Práci trestáme odvody a stát utrácí rychleji, než vybírá. Hříchy vlád, kde škrtat a náš program: výdajová brzda, nižší odvody a estonský model. A zastáncům daně z kapitálu připomeneme, že kapitál musí nejdřív vzniknout.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:49:26</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" />
+			<itunes:episodeType>full</itunes:episodeType>
+		<itunes:title>Daně? Máme právo na ně! Díl 3: Česko</itunes:title><media:thumbnail url="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" /></item>
 		<item>
 			<title> Daně? Máme právo na ně! Díl 2: Evropa</title>
 			<description>&lt;p&gt;Druhé zasedání našeho daňového think tanku vyráží do Evropy. Co funguje a co ne? Estonsko má potřinácté za sebou nejlepší daňový systém v OECD a Švýcaři si dluhovou brzdu odhlasovali v referendu. Švédsko srazilo daně z poloviny HDP na 41 procent a nezchudlo. Francie vybírá nejvíc v Unii a v žebříčku konkurenceschopnosti je poslední. A Itálie zjistila, kolik stojí dárek za sto deset procent.&lt;/p&gt;
@@ -487,21 +503,5 @@
 			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" />
 			<itunes:episodeType>full</itunes:episodeType>
 		<itunes:title>Interview with General Yaakov Amidror about Iran, Hamas and Hezbollah</itunes:title><media:thumbnail url="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" /></item>
-		<item>
-			<title>A US Air Force General on Iran, Logistics, and the War That Comes from the Sky</title>
-			<description>&lt;p&gt;Modern wars no longer begin on the ground. They begin in the air—and even earlier in spreadsheets, satellite imagery, and logistics plans. That is why we invited US Air Force General Leonard J. Kosinski to the podcast, who served as Director for Logistics on the Pentagon’s Joint Staff and spent more than three decades planning global operations for the U.S. military.We discuss the war with Iran through the eyes of someone who understands how thousands of targets are planned, how the architecture of an air campaign actually works, and why logistics ultimately decides the outcome—because without it, no modern war would last more than a few days.&lt;/p&gt;
-</description>
-			<link>https://podcasters.spotify.com/pod/show/jan514/episodes/A-US-Air-Force-General-on-Iran--Logistics--and-the-War-That-Comes-from-the-Sky-e3g8gln</link>
-			<guid isPermaLink="false">04df5c3d-2988-4898-8d09-0d36d540ec6c</guid>
-			<dc:creator>Jan Růžička</dc:creator>
-			<pubDate>Wed, 11 Mar 2026 06:17:09 GMT</pubDate>
-			<enclosure url="http://podcast-relay.novtom.workers.dev/?u=https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-2-10/419743034-44100-2-15de3f113b157.mp3" length="49943195" type="audio/mpeg" />
-			<itunes:summary>&lt;p&gt;Modern wars no longer begin on the ground. They begin in the air—and even earlier in spreadsheets, satellite imagery, and logistics plans. That is why we invited US Air Force General Leonard J. Kosinski to the podcast, who served as Director for Logistics on the Pentagon’s Joint Staff and spent more than three decades planning global operations for the U.S. military.We discuss the war with Iran through the eyes of someone who understands how thousands of targets are planned, how the architecture of an air campaign actually works, and why logistics ultimately decides the outcome—because without it, no modern war would last more than a few days.&lt;/p&gt;
-</itunes:summary>
-			<itunes:explicit>false</itunes:explicit>
-			<itunes:duration>00:52:01</itunes:duration>
-			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" />
-			<itunes:episodeType>full</itunes:episodeType>
-		<itunes:title>A US Air Force General on Iran, Logistics, and the War That Comes from the Sky</itunes:title><media:thumbnail url="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" /></item>
 		</channel>
 </rss>
