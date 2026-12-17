@@ -5,7 +5,7 @@
 		<description>&lt;p&gt;Vítejte u našeho podcastu! Jeden z nás je businessman, druhý trader, a spolu se bavíme o ekonomii, financích, politice a mezinárodních vztazích. Děláme taky rozhovory s lidmi z celého světa: od Hongkongu po New York. Podcast je někdy česky, někdy anglicky. Btw, nemáme paywall ani se vám nesnažíme nic prodat. Na X (Twitter) nás najdete jako @janruzijan &amp;amp; @kweenolog.&lt;br /&gt;&lt;br /&gt;Welcome to our podcast! One of us is a businessman, the other is a trader, and we talk about macro, finance, politics, and international affairs. We also interview interesting people from all over the world, starting in Hong Kong and finishing in New York. Sometime podcast is in English, sometime in Czech. There's no paywall, and we don't sell anything. We simply provide data and facts. You can find us on X (Twitter): @janruzijan &amp;amp; @kweenolog.&lt;/p&gt;</description>
 		<link>https://novtom.github.io/rss/feeds/ruz_vor.xml</link>
 		<generator>Anchor Podcasts</generator>
-		<lastBuildDate>Wed, 16 Dec 2026 13:45:46 GMT</lastBuildDate>
+		<lastBuildDate>Wed, 16 Dec 2026 15:59:28 GMT</lastBuildDate>
 		<atom:link href="https://anchor.fm/s/f5e22098/podcast/rss" rel="self" type="application/rss+xml" />
 		<author>Jan Růžička</author>
 		<copyright>Jan Růžička</copyright>
@@ -23,6 +23,22 @@
 			<itunes:category text="Politics" />
 		</itunes:category>
 		<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" />
+		<item>
+			<title> Daně? Máme právo na ně! Díl 4: Dva na dva s PAQ</title>
+			<description>&lt;p&gt;Na daně se díváme každý z jiné strany, a tak jsme si sedli k jednomu stolu: Růžička/Kweenolog a Daniel Prokop a Petr Vilím z PAQ Research. Ekonomie je vždycky politická, protože každý si vybírá graf, který se mu hodí. Tentokrát jsme proto na stůl dali všechny. A ukázalo se, že debata pravice a levice může být kultivovaná, vtipná a do hloubky. 2 hodiny o daních, 36 grafů a anketa o nejdražší louku v Česku. Merry Christmas!&lt;/p&gt;
+</description>
+			<link>https://podcasters.spotify.com/pod/show/jan514/episodes/Dan--Mme-prvo-na-n--Dl-4-Dva-na-dva-s-PAQ-e3ucd3g</link>
+			<guid isPermaLink="false">7fec665f-5ebe-44f4-94ad-2341dd8920b4</guid>
+			<dc:creator>Jan Růžička</dc:creator>
+			<pubDate>Wed, 16 Dec 2026 15:56:25 GMT</pubDate>
+			<enclosure url="http://podcast-relay.novtom.workers.dev/?u=https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-16/439595685-44100-2-7c4ea783f87c6.mp3" length="102133341" type="audio/mpeg" />
+			<itunes:summary>&lt;p&gt;Na daně se díváme každý z jiné strany, a tak jsme si sedli k jednomu stolu: Růžička/Kweenolog a Daniel Prokop a Petr Vilím z PAQ Research. Ekonomie je vždycky politická, protože každý si vybírá graf, který se mu hodí. Tentokrát jsme proto na stůl dali všechny. A ukázalo se, že debata pravice a levice může být kultivovaná, vtipná a do hloubky. 2 hodiny o daních, 36 grafů a anketa o nejdražší louku v Česku. Merry Christmas!&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>01:46:23</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" />
+			<itunes:episodeType>full</itunes:episodeType>
+		<itunes:title>Daně? Máme právo na ně! Díl 4: Dva na dva s PAQ</itunes:title><media:thumbnail url="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" /></item>
 		<item>
 			<title>Daně? Máme právo na ně! Díl 3: Česko</title>
 			<description>&lt;p&gt;Třetí zasedání našeho daňového think tanku, tentokrát s českými čísly. Česko nemá problém s příjmy, ale s výdaji. Práci trestáme odvody a stát utrácí rychleji, než vybírá. Hříchy vlád, kde škrtat a náš program: výdajová brzda, nižší odvody a estonský model. A zastáncům daně z kapitálu připomeneme, že kapitál musí nejdřív vzniknout.&lt;/p&gt;
@@ -487,21 +503,5 @@
 			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" />
 			<itunes:episodeType>full</itunes:episodeType>
 		<itunes:title>Trump vs. Iran: shock, oil and market chaos</itunes:title><media:thumbnail url="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" /></item>
-		<item>
-			<title>Interview with General Yaakov Amidror about Iran, Hamas and Hezbollah</title>
-			<description>&lt;p&gt;General Yaakov Amidror joined the Israeli military before the Six-Day War in 1967, serving on the front lines in the Sinai. He later fought in the Yom Kippur War in 1973 and spent two decades in the IDF, including senior command positions. He then went into politics, most recently serving as Israel’s National Security Advisor. There are few people better placed to explain what is happening in the Middle East today and Israel’s strategy toward Iran, Hamas and Hezbollah.&lt;/p&gt;
-</description>
-			<link>https://podcasters.spotify.com/pod/show/jan514/episodes/Interview-with-General-Yaakov-Amidror-about-Iran--Hamas-and-Hezbollah-e3gjael</link>
-			<guid isPermaLink="false">94e4f285-7c5e-4cba-874b-e24c12c03ac1</guid>
-			<dc:creator>Jan Růžička</dc:creator>
-			<pubDate>Wed, 18 Mar 2026 08:37:14 GMT</pubDate>
-			<enclosure url="http://podcast-relay.novtom.workers.dev/?u=https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-2-17/420219019-44100-2-e83f802c23fb6.mp3" length="44045791" type="audio/mpeg" />
-			<itunes:summary>&lt;p&gt;General Yaakov Amidror joined the Israeli military before the Six-Day War in 1967, serving on the front lines in the Sinai. He later fought in the Yom Kippur War in 1973 and spent two decades in the IDF, including senior command positions. He then went into politics, most recently serving as Israel’s National Security Advisor. There are few people better placed to explain what is happening in the Middle East today and Israel’s strategy toward Iran, Hamas and Hezbollah.&lt;/p&gt;
-</itunes:summary>
-			<itunes:explicit>false</itunes:explicit>
-			<itunes:duration>00:45:52</itunes:duration>
-			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" />
-			<itunes:episodeType>full</itunes:episodeType>
-		<itunes:title>Interview with General Yaakov Amidror about Iran, Hamas and Hezbollah</itunes:title><media:thumbnail url="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41152374/41152374-1758457560496-d665f39843aa3.jpg" /></item>
 		</channel>
 </rss>
